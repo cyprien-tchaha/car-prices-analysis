@@ -2,10 +2,10 @@
 
 A regression analysis of **426,880 used-car listings** to identify which vehicle attributes drive market price — and what that means for a used-car dealership trying to fine-tune its inventory.
 
-📓 **[View the full analysis notebook → `prompt_II.ipynb`](prompt_II.ipynb)**
+**[View the full analysis notebook → `prompt_II.ipynb`](prompt_II.ipynb)**
 
-📊 **Dataset:** [Used Cars on Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data)
-🛠 **Framework:** CRISP-DM (Business Understanding → Data Understanding → Data Preparation → Modeling → Evaluation → Deployment)
+**Dataset:** [Used Cars on Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data)
+**Framework:** CRISP-DM (Business Understanding → Data Understanding → Data Preparation → Modeling → Evaluation → Deployment)
 
 ---
 
@@ -44,7 +44,7 @@ Translated into a data-science problem: build an interpretable **regression mode
 
 ## What drives price (the answer for the dealer)
 
-### 🟢 Features that increase price
+### Features that increase price
 
 - **Diesel work trucks** (F-250, Ram 2500): +95% premium
 - **Trucks, pickups, SUVs, off-road vehicles**: +30% to +66%
@@ -53,7 +53,7 @@ Translated into a data-science problem: build an interpretable **regression mode
 - **`new` / `like new` condition**: +20% to +30%
 - **Premium brands** (Lexus, etc.): +20% to +35%
 
-### 🔴 Features that decrease price
+### Features that decrease price
 
 - **Title problems** (`missing`, `parts only`, `salvage`): **−30% to −45%** — the single biggest avoidable discount
 - **`salvage` or `fair` condition**: −41% to −43%
@@ -61,7 +61,7 @@ Translated into a data-science problem: build an interpretable **regression mode
 - **Each ~7 years of age**: −34%
 - **Each ~62K additional miles**: −22%
 
-### 🟡 Features that barely matter
+### Features that barely matter
 
 - **Paint color** — standard colors are essentially identical in pricing
 - **Brand prestige beyond the mid-tier** — condition and title quality dominate
